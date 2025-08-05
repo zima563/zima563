@@ -55,6 +55,9 @@
 
 ---
 
+[![trophy](https://github-profile-trophy.vercel.app/?username=zima563&theme=onedark)](https://github.com/ryo-ma/github-profile-trophy)
+
+
 ### 🚀 Pinned Projects
 
 > Check out the repositories below for examples of my backend work, including **medical/healthcare platforms**, product management, and modern API-driven apps.<br>
