@@ -43,6 +43,9 @@
 
 ---
 
+![Mohamed's GitHub stats](https://github-readme-stats.vercel.app/api?username=zima563&show_icons=true&theme=radical)
+
+
 ### 🔗 Connect With Me
 
 - 📧 Email: mohamedabdelazim654@gmail.com
