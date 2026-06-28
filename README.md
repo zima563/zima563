@@ -50,7 +50,7 @@ Git • GitHub • Docker • Postman • cPanel
 
 ---
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=zima563&show_icons=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=MohamedAbdelazim&show_icons=true&theme=github_dark)
 
 ---
 
