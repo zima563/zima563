@@ -98,9 +98,9 @@ I have professional experience contributing to real-world client projects across
 
 ## 📈 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=zima563\&show_icons=true\&theme=tokyonight\&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=MohamedAbdelazim\&show_icons=true\&theme=tokyonight\&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=zima563\&layout=compact\&theme=tokyonight\&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MohamedAbdelazim\&layout=compact\&theme=tokyonight\&hide_border=true)
 
 ---
 
@@ -116,8 +116,8 @@ I have professional experience contributing to real-world client projects across
 
 ## 📫 Let's Connect
 
-* 💼 LinkedIn: YOUR_LINKEDIN_URL
-* 📧 Email: YOUR_EMAIL
+* 💼 LinkedIn: (https://www.linkedin.com/in/mohamed-abdelazim-12192b2a1/)
+* 📧 Email: (mohamedabdelazim654@gmail.com)
 
 ---
 
